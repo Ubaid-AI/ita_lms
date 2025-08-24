@@ -11,15 +11,15 @@ app_license = "mit"
 # required_apps = []
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "ita_lms",
-# 		"logo": "/assets/ita_lms/logo.png",
-# 		"title": "Ita Lms",
-# 		"route": "/ita_lms",
-# 		"has_permission": "ita_lms.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "ita_lms",
+		"logo": "/assets/ita_lms/images/ita-logo.png",
+		"title": "Ita Lms",
+		"route": "/app/home",
+		"has_permission": "ita_lms.api.permission.has_app_permission"
+	}
+]
 
 # Includes in <head>
 # ------------------

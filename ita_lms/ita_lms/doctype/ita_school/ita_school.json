@@ -1,0 +1,186 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:school_name",
+ "creation": "2025-08-23 13:40:18.329966",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "school_name",
+  "school_code",
+  "emis_code",
+  "registration_number",
+  "school_head",
+  "school_category",
+  "column_break_dkrl",
+  "school_level",
+  "gender_studying",
+  "contact_number",
+  "section_break_dkce",
+  "school_address",
+  "section_break_repi",
+  "district_name",
+  "tehsil",
+  "muza",
+  "column_break_nyak",
+  "program",
+  "village",
+  "uc",
+  "section_break_lzsc",
+  "note"
+ ],
+ "fields": [
+  {
+   "fieldname": "school_name",
+   "fieldtype": "Data",
+   "label": "School Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "registration_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Registration Number",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_level",
+   "fieldtype": "Link",
+   "label": "School Level",
+   "options": "Ita School level"
+  },
+  {
+   "fieldname": "column_break_dkrl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "school_head",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "School Head",
+   "options": "Instructor",
+   "reqd": 1
+  },
+  {
+   "fieldname": "school_category",
+   "fieldtype": "Link",
+   "label": "School Category",
+   "options": "Ita School Category"
+  },
+  {
+   "fieldname": "gender_studying",
+   "fieldtype": "Link",
+   "label": "Gender Studying",
+   "options": "Gender"
+  },
+  {
+   "fieldname": "contact_number",
+   "fieldtype": "Phone",
+   "label": "Contact Number"
+  },
+  {
+   "fieldname": "section_break_dkce",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "school_address",
+   "fieldtype": "Small Text",
+   "label": "School Address"
+  },
+  {
+   "fieldname": "section_break_repi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tehsil",
+   "fieldtype": "Link",
+   "label": "Tehsil",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "muza",
+   "fieldtype": "Link",
+   "label": "Muza",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "district_name",
+   "fieldtype": "Link",
+   "label": "District Name",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "column_break_nyak",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "village",
+   "fieldtype": "Link",
+   "label": "Village",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "uc",
+   "fieldtype": "Link",
+   "label": "UC",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "program",
+   "fieldtype": "Link",
+   "label": "Program",
+   "options": "Program"
+  },
+  {
+   "fieldname": "section_break_lzsc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Long Text",
+   "label": "Note"
+  },
+  {
+   "fieldname": "school_code",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "School Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "emis_code",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "EMIS Code",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-24 19:01:34.062180",
+ "modified_by": "Administrator",
+ "module": "Ita Lms",
+ "name": "Ita School",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "school_name",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
