@@ -1,0 +1,118 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"Ft1CLVyeJw\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Company Information\",\"col\":12}},{\"id\":\"1qMHkwZBAL\",\"type\":\"custom_block\",\"data\":{\"custom_block_name\":\"Teacher Info\",\"col\":12}},{\"id\":\"K5J0Qm2Pp6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Classes\",\"col\":4}},{\"id\":\"Y0zCJDLQS8\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Students\",\"col\":4}},{\"id\":\"YB4B_7O7G9\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Programs\",\"col\":4}},{\"id\":\"1yUHNVI0B-\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Assigments\",\"col\":4}},{\"id\":\"ieMtp4msvp\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Add New Data</b></span>\",\"col\":12}},{\"id\":\"OhKnQlAIVd\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u271b Assignmen\",\"col\":3}},{\"id\":\"UyiozMrFi8\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"uEeuO8EIVh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Teacher Dashboard\",\"col\":3}},{\"id\":\"w0Jo7wIIft\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"ITA Program\",\"col\":3}},{\"id\":\"xAHiVwz_DF\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Class\",\"col\":3}},{\"id\":\"kQ_QUPoPqP\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Topic\",\"col\":3}},{\"id\":\"fP6LTY2rX6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Assignment\",\"col\":3}},{\"id\":\"p4BPWto7ZO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Assignment Submission\",\"col\":3}}]",
+ "creation": "2025-08-26 12:43:45.915738",
+ "custom_blocks": [
+  {
+   "custom_block_name": "Teacher Info",
+   "label": "Teacher Info"
+  },
+  {
+   "custom_block_name": "Company Information",
+   "label": "Company Information"
+  }
+ ],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "color-review-points",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Teacher Portal",
+ "links": [],
+ "modified": "2025-08-29 12:56:53.389102",
+ "modified_by": "Administrator",
+ "module": "Ita Lms",
+ "name": "Teacher Portal",
+ "number_cards": [
+  {
+   "label": "Classes",
+   "number_card_name": "Classes"
+  },
+  {
+   "label": "Programs",
+   "number_card_name": "Programs"
+  },
+  {
+   "label": "Assigments",
+   "number_card_name": "Assigments"
+  },
+  {
+   "label": "Students",
+   "number_card_name": "Students"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Education Manager"
+  },
+  {
+   "role": "Teacher Portal"
+  }
+ ],
+ "sequence_id": 3.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Teacher Dashboard",
+   "link_to": "Teacher Dashboard",
+   "type": "Dashboard"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "ITA Program",
+   "link_to": "ITA Program",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "\u271b Assignmen",
+   "link_to": "ITA Assignment",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Assignment",
+   "link_to": "ITA Assignment",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Assignment Submission",
+   "link_to": "ITA Assignment Submission",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Class",
+   "link_to": "Program",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Topic",
+   "link_to": "Topic",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Teacher Portal"
+}
