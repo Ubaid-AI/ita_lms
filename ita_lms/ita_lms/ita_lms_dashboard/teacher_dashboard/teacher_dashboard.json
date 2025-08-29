@@ -1,0 +1,41 @@
+{
+ "cards": [
+  {
+   "card": "Students"
+  },
+  {
+   "card": "Classes"
+  },
+  {
+   "card": "Courses"
+  },
+  {
+   "card": "Assigments"
+  },
+  {
+   "card": "Programs"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "ITA Program Wise Student",
+   "width": "Half"
+  },
+  {
+   "chart": "Class Wise Students",
+   "width": "Half"
+  }
+ ],
+ "creation": "2025-08-27 15:16:29.366419",
+ "dashboard_name": "Teacher Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2025-08-27 16:09:41.227861",
+ "modified_by": "Administrator",
+ "module": "Ita Lms",
+ "name": "Teacher Dashboard",
+ "owner": "Administrator"
+}

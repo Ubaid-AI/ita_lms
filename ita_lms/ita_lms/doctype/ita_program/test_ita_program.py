@@ -5,5 +5,5 @@
 from frappe.tests.utils import FrappeTestCase
 
 
-class TestItaClass(FrappeTestCase):
+class TestITAProgram(FrappeTestCase):
 	pass

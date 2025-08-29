@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:school_board_name",
+ "creation": "2025-08-26 14:24:38.310257",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "school_board_name",
+  "text_book_board_code",
+  "board_province",
+  "district"
+ ],
+ "fields": [
+  {
+   "fieldname": "school_board_name",
+   "fieldtype": "Data",
+   "label": "Text Book Board Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "board_province",
+   "fieldtype": "Link",
+   "label": "Province",
+   "link_filters": "[[\"Territory\",\"custom_location_type\",\"=\",\"Province\"]]",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "district",
+   "fieldtype": "Link",
+   "label": "District",
+   "link_filters": "[[\"Territory\",\"custom_location_type\",\"=\",\"District\"]]",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "text_book_board_code",
+   "fieldtype": "Data",
+   "label": "Text Book Board Code"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-27 08:19:16.692858",
+ "modified_by": "Administrator",
+ "module": "Ita Lms",
+ "name": "Text book Board",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

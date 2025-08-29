@@ -5,5 +5,5 @@
 from frappe.model.document import Document
 
 
-class ItaClass(Document):
+class StudentProgram(Document):
 	pass
